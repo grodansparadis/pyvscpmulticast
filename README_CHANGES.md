@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Separated multicast code from pyvscp (54ff9ca)
 - Initial commit (4815fbd)
 
